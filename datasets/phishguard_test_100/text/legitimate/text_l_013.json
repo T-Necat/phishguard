@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_013",
+  "content": "From: Marriott Bonvoy <reservations@marriott.com>\nSubject: Your reservation at Marriott Marquis is confirmed\nDate: Thu, 19 Dec 2024 11:30:00 +0000\n\nDear John Doe,\n\nWe are pleased to confirm your reservation at the New York Marriott Marquis.\n\nConfirmation Number: 87654321\nCheck-in: January 10, 2025\nCheck-out: January 15, 2025\nRoom Type: 1 King Bed, City View\n\nAddress:\n1535 Broadway\nNew York, NY 10036\n\nView or modify your reservation: https://www.marriott.com/reservation/lookup.mi?confirmationNumber=87654321\n\nWe look forward to welcoming you.\n\nSincerely,\nMarriott Guest Services",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Marriott"
+}

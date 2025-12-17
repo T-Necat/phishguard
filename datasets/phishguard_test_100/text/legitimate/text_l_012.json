@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_012",
+  "content": "From: United Airlines <confirmation@united.com>\nSubject: Your flight to New York is confirmed - Confirmation #UA123XYZ\nDate: Thu, 19 Dec 2024 10:15:00 +0000\n\nFlight Confirmation: UA123XYZ\n\nHello John,\n\nYour trip to New York is booked. Please review your flight details below.\n\nFlight: UA 456\nDate: January 10, 2025\nDeparture: San Francisco (SFO) at 8:00 AM\nArrival: New York (JFK) at 4:30 PM\n\nPassenger: John Doe\nSeat: 22A\n\nManage your booking: https://www.united.com/en/us/manageres/trip/UA123XYZ\n\nThank you for flying with United.\n\n---\nThis is an automated email. Please do not reply.",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "United Airlines"
+}

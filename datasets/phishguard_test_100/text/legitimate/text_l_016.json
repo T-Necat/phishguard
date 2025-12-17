@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_016",
+  "content": "From: Instagram <no-reply@mail.instagram.com>\nSubject: Your password on Instagram has been changed\nDate: Thu, 19 Dec 2024 14:00:00 +0000\n\nHi john_doe,\n\nYour password for your Instagram account @john_doe was changed on December 19, 2024.\n\nIf you changed your password, you can disregard this email.\n\nIf you didn't change your password, secure your account here: https://www.instagram.com/accounts/password/reset/\n\nThanks,\nThe Instagram Team",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Instagram"
+}

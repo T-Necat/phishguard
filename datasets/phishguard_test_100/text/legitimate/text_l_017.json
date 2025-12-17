@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_017",
+  "content": "From: Coursera <no-reply@coursera.org>\nSubject: Welcome to 'Machine Learning' by Stanford University\nDate: Thu, 19 Dec 2024 15:00:00 +0000\n\nWelcome, John!\n\nYou have successfully enrolled in Machine Learning, offered by Stanford University.\n\nThe course starts on January 6, 2025. You can access the course materials and syllabus now.\n\nGo to course: https://www.coursera.org/learn/machine-learning\n\nWe recommend reviewing the first week's materials before the course begins.\n\nHappy learning,\nThe Coursera Team",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Coursera"
+}

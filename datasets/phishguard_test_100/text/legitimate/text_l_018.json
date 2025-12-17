@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_018",
+  "content": "From: Ticketmaster <orders@ticketmaster.com>\nSubject: Your Tickets to 'Awesome Concert' are Ready!\nDate: Thu, 19 Dec 2024 16:30:00 +0000\n\nYour tickets are here!\n\nEvent: Awesome Concert\nDate: February 1, 2025, 8:00 PM\nVenue: The Grand Arena\nSeats: Section 101, Row B, Seats 3-4\n\nTo view and manage your tickets, sign in to your Ticketmaster account.\n\nView My Tickets: https://www.ticketmaster.com/member/order_history\n\nImportant: You will need to show your tickets on your mobile device to enter the venue.\n\nEnjoy the show!\nTicketmaster",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Ticketmaster"
+}

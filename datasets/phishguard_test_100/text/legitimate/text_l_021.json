@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_021",
+  "content": "From: SurveyMonkey <invites@surveymonkey.com>\nSubject: How was your recent support experience?\nDate: Fri, 20 Dec 2024 11:00:00 +0000\n\nWe'd love to hear your feedback!\n\nHelp us improve by rating your recent experience with our customer support team. The survey will only take 2 minutes.\n\nStart Survey: https://www.surveymonkey.com/r/ABC123X\n\nYour feedback is important to us and helps us serve you better.\n\nThanks,\nThe Support Team",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "SurveyMonkey"
+}

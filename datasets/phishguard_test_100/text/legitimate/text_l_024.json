@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_024",
+  "content": "From: Red Cross <donations@redcross.org>\nSubject: Thank you for your donation to the Red Cross\nDate: Fri, 20 Dec 2024 14:00:00 +0000\n\nDear John Doe,\n\nThank you for your generous donation of $50.00 to the American Red Cross. Your support helps us respond to disasters and emergencies.\n\nDonation ID: RC12345678\nDate: December 20, 2024\n\nYour official tax receipt is attached to this email.\n\nLearn more about how your donation makes a difference: https://www.redcross.org/your-impact\n\nWith gratitude,\nAmerican Red Cross",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Red Cross"
+}

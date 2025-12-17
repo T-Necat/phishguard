@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_005",
+  "content": "From: Global Shipping & Logistics <tracking@gsl-shipping.com>\nSubject: Your package is on its way! Tracking #GSL987654321\nDate: Wed, 18 Dec 2024 14:00:00 +0000\n\nHello,\n\nGood news! Your order from The Online Store has shipped.\n\nIt is scheduled to be delivered on Friday, December 20, 2024.\n\nTrack your package:\nhttps://www.gsl-shipping.com/track?id=GSL987654321\n\nTracking Number: GSL987654321\n\nShipment Details:\n- 1 package\n- 0.5 kg\n\nWe'll keep you updated on the status of your delivery.\n\nSincerely,\nGlobal Shipping & Logistics Customer Service",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Global Shipping & Logistics"
+}

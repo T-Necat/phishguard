@@ -1,0 +1,14 @@
+{
+  "dataset_name": "phishguard_test_100",
+  "version": "1.0",
+  "total_samples": 100,
+  "text_samples": 50,
+  "image_samples": 50,
+  "phishing_samples": 50,
+  "legitimate_samples": 50,
+  "created_date": "2025-12-17T23:55:28.261005",
+  "sources": [
+    "ealvaradob/phishing-dataset",
+    "synthetic"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_022",
+  "content": "From: GoDaddy <support@godaddy.com>\nSubject: Action Required: Your domain 'myawesomewebsite.com' is expiring soon\nDate: Fri, 20 Dec 2024 12:00:00 +0000\n\nDon't lose your domain!\n\nYour domain, myawesomewebsite.com, is set to expire on January 20, 2025.\n\nTo ensure your website and email stay online, renew your domain before the expiration date.\n\nRenew Now: https://dcc.godaddy.com/domains/myawesomewebsite.com/renew\n\nIf you have auto-renew enabled, no action is needed. You can check your renewal settings in your account.\n\nThanks,\nGoDaddy",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "GoDaddy"
+}

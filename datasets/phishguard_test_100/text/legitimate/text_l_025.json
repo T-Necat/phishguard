@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_025",
+  "content": "From: The New York Times <alerts@nytimes.com>\nSubject: Breaking News: Major scientific discovery announced\nDate: Fri, 20 Dec 2024 15:00:00 +0000\n\nBREAKING NEWS\n\nResearchers announce a major breakthrough in fusion energy, potentially paving the way for clean, limitless power.\n\nRead the full story: https://www.nytimes.com/2024/12/20/science/fusion-energy-breakthrough.html\n\n---\nYou are receiving this alert because you signed up for breaking news from The New York Times. Manage your email preferences here.",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "The New York Times"
+}

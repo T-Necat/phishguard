@@ -1,0 +1,101 @@
+sample_id,format,label,attack_type,targeted_brand,confidence_expected,source_dataset,notes,source,generated_date
+text_p_001,text,1,Credential Harvesting,PayPal,85.0,enhanced-phishing-dataset,Enhanced with detailed PayPal security alert,,
+text_p_002,text,1,Credential Harvesting,Microsoft,85.0,enhanced-phishing-dataset,Enhanced with Microsoft account security alert,,
+text_p_003,text,1,Credential Harvesting,Amazon,85.0,enhanced-phishing-dataset,Amazon account security alert with device details,,
+text_p_004,text,1,Credential Harvesting,Netflix,85.0,enhanced-phishing-dataset,Netflix subscription payment failure scam,,
+text_p_005,text,1,Delivery Scam,DHL,85.0,enhanced-phishing-dataset,DHL customs clearance payment scam,,
+text_p_006,text,1,Credential Harvesting,DocuSign,85.0,enhanced-phishing-dataset,DocuSign document signing credential theft,,
+text_p_007,text,1,Credential Harvesting,Apple,85.0,enhanced-phishing-dataset,Apple ID iCloud unauthorized access alert,,
+text_p_008,text,1,Credential Harvesting,LinkedIn,85.0,enhanced-phishing-dataset,LinkedIn security alert with profile changes,,
+text_p_009,text,1,Credential Harvesting,Wells Fargo,85.0,enhanced-phishing-dataset,Wells Fargo fraud alert with wire transfer,,
+text_p_010,text,1,Credential Harvesting,Generic Corporate IT,85.0,enhanced-phishing-dataset,IT department password expiration scam,,
+text_p_011,text,1,Credential Harvesting,Zoom,85.0,enhanced-phishing-dataset,Zoom meeting invitation credential theft,,
+text_p_012,text,1,Business Email Compromise,Generic Corporate CEO,85.0,enhanced-phishing-dataset,CEO wire transfer BEC attack,,
+text_p_013,text,1,Credential Harvesting,Google,85.0,enhanced-phishing-dataset,Google account security alert from Russia,,
+text_p_014,text,1,Credential Harvesting,Adobe,85.0,enhanced-phishing-dataset,Adobe Creative Cloud subscription expiration,,
+text_p_015,text,1,Tax Refund Scam,IRS,85.0,enhanced-phishing-dataset,IRS tax refund notification scam,,
+text_p_016,text,1,Account Suspension Scam,WhatsApp,85.0,enhanced-phishing-dataset,WhatsApp account suspension threat,,
+text_p_017,text,1,Credential Harvesting,Facebook,85.0,enhanced-phishing-dataset,Facebook security alert from Nigeria,,
+text_p_018,text,1,Invoice Fraud,Generic Business,85.0,enhanced-phishing-dataset,Fake invoice payment demand with legal threats,,
+text_p_019,text,1,Upgrade Scam,Dropbox,85.0,enhanced-phishing-dataset,Dropbox storage full upgrade scam,,
+text_p_020,text,1,Cryptocurrency Scam,Coinbase,85.0,enhanced-phishing-dataset,Coinbase unauthorized withdrawal alert,,
+text_p_021,text,1,Delivery Scam,UPS,85.0,enhanced-phishing-dataset,UPS delivery failure with fee payment,,
+text_p_022,text,1,Subscription Scam,Spotify,85.0,enhanced-phishing-dataset,Spotify Premium payment failure scam,,
+text_p_023,text,1,HR/Benefits Phishing,Generic Corporate HR,85.0,enhanced-phishing-dataset,Annual benefits enrollment credential theft,,
+text_p_024,text,1,Credential Harvesting,Microsoft,85.0,enhanced-phishing-dataset,Microsoft account suspicious login from China,,
+text_p_025,text,1,Credit Card Fraud Alert,American Express,85.0,enhanced-phishing-dataset,American Express fraud alert from Dubai,,
+text_l_001,text,0,,Medium,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_002,text,0,,The Online Store,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_003,text,0,,Grammarly,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_004,text,0,,Google,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_005,text,0,,Global Shipping & Logistics,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_006,text,0,,LinkedIn,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_007,text,0,,Trello,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_008,text,0,,Dropbox,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_009,text,0,,Spotify,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_010,text,0,,Zoom,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_011,text,0,,Tech Corp,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_012,text,0,,United Airlines,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_013,text,0,,Marriott,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_014,text,0,,Chase Bank,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_015,text,0,,Microsoft,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_016,text,0,,Instagram,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_017,text,0,,Coursera,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_018,text,0,,Ticketmaster,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_019,text,0,,City Health Clinic,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_020,text,0,,Adobe,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_021,text,0,,SurveyMonkey,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_022,text,0,,GoDaddy,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_023,text,0,,Reddit,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_024,text,0,,Red Cross,95.0,gemini-generated,High-quality synthetic legitimate email,,
+text_l_025,text,0,,The New York Times,95.0,gemini-generated,High-quality synthetic legitimate email,,
+img_p_001,image,1,Credential Harvesting,PayPal,,,,text_conversion,2025-12-18
+img_p_002,image,1,Credential Harvesting,Microsoft,,,,text_conversion,2025-12-18
+img_p_003,image,1,Credential Harvesting,Amazon,,,,text_conversion,2025-12-18
+img_p_004,image,1,Credential Harvesting,Netflix,,,,text_conversion,2025-12-18
+img_p_005,image,1,Delivery Scam,DHL,,,,text_conversion,2025-12-18
+img_p_006,image,1,Credential Harvesting,DocuSign,,,,text_conversion,2025-12-18
+img_p_007,image,1,Credential Harvesting,Apple,,,,text_conversion,2025-12-18
+img_p_008,image,1,Credential Harvesting,LinkedIn,,,,text_conversion,2025-12-18
+img_p_009,image,1,Credential Harvesting,Wells Fargo,,,,text_conversion,2025-12-18
+img_p_010,image,1,Credential Harvesting,Generic Corporate IT,,,,text_conversion,2025-12-18
+img_p_011,image,1,Credential Harvesting,Zoom,,,,text_conversion,2025-12-18
+img_p_012,image,1,Business Email Compromise (BEC),Generic Corporate CEO,,,,text_conversion,2025-12-18
+img_p_013,image,1,Credential Harvesting,Google,,,,text_conversion,2025-12-18
+img_p_014,image,1,Credential Harvesting,Adobe,,,,text_conversion,2025-12-18
+img_p_015,image,1,Tax Refund Scam,IRS (Internal Revenue Service),,,,text_conversion,2025-12-18
+img_p_016,image,1,Account Suspension Scam,WhatsApp,,,,text_conversion,2025-12-18
+img_p_017,image,1,Credential Harvesting,Facebook,,,,text_conversion,2025-12-18
+img_p_018,image,1,Invoice Fraud,Generic Business,,,,text_conversion,2025-12-18
+img_p_019,image,1,Upgrade Scam,Dropbox,,,,text_conversion,2025-12-18
+img_p_020,image,1,Cryptocurrency Scam,Coinbase,,,,text_conversion,2025-12-18
+img_p_021,image,1,Delivery Scam,UPS,,,,text_conversion,2025-12-18
+img_p_022,image,1,Subscription Scam,Spotify,,,,text_conversion,2025-12-18
+img_p_023,image,1,HR/Benefits Phishing,Generic Corporate HR,,,,text_conversion,2025-12-18
+img_p_024,image,1,Credential Harvesting,Microsoft,,,,text_conversion,2025-12-18
+img_p_025,image,1,Credit Card Fraud Alert Scam,American Express,,,,text_conversion,2025-12-18
+img_l_001,image,0,,Medium,,,,text_conversion,2025-12-18
+img_l_002,image,0,,The Online Store,,,,text_conversion,2025-12-18
+img_l_003,image,0,,Grammarly,,,,text_conversion,2025-12-18
+img_l_004,image,0,,Google,,,,text_conversion,2025-12-18
+img_l_005,image,0,,Global Shipping & Logistics,,,,text_conversion,2025-12-18
+img_l_006,image,0,,LinkedIn,,,,text_conversion,2025-12-18
+img_l_007,image,0,,Trello,,,,text_conversion,2025-12-18
+img_l_008,image,0,,Dropbox,,,,text_conversion,2025-12-18
+img_l_009,image,0,,Spotify,,,,text_conversion,2025-12-18
+img_l_010,image,0,,Zoom,,,,text_conversion,2025-12-18
+img_l_011,image,0,,Tech Corp,,,,text_conversion,2025-12-18
+img_l_012,image,0,,United Airlines,,,,text_conversion,2025-12-18
+img_l_013,image,0,,Marriott,,,,text_conversion,2025-12-18
+img_l_014,image,0,,Chase Bank,,,,text_conversion,2025-12-18
+img_l_015,image,0,,Microsoft,,,,text_conversion,2025-12-18
+img_l_016,image,0,,Instagram,,,,text_conversion,2025-12-18
+img_l_017,image,0,,Coursera,,,,text_conversion,2025-12-18
+img_l_018,image,0,,Ticketmaster,,,,text_conversion,2025-12-18
+img_l_019,image,0,,City Health Clinic,,,,text_conversion,2025-12-18
+img_l_020,image,0,,Adobe,,,,text_conversion,2025-12-18
+img_l_021,image,0,,SurveyMonkey,,,,text_conversion,2025-12-18
+img_l_022,image,0,,GoDaddy,,,,text_conversion,2025-12-18
+img_l_023,image,0,,Reddit,,,,text_conversion,2025-12-18
+img_l_024,image,0,,Red Cross,,,,text_conversion,2025-12-18
+img_l_025,image,0,,The New York Times,,,,text_conversion,2025-12-18

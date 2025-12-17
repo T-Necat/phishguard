@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard | AI-Powered Email Phishing Detection</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #FAFBFC;
+            --bg-secondary: #FFFFFF;
+            --text-primary: #1a1a2e;
+            --text-secondary: #4a5568;
+            --accent: #7c3aed;
+            --accent-light: #ede9fe;
+            --border: #e2e8f0;
+            --success: #059669;
+            --warning: #dc2626;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+        }
+
+        .slide {
+            min-height: 100vh;
+            padding: 80px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-bottom: 1px solid var(--border);
+            position: relative;
+        }
+
+        .slide:nth-child(odd) {
+            background: var(--bg-secondary);
+        }
+
+        .slide-number {
+            position: absolute;
+            top: 40px;
+            right: 10%;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 14px;
+            color: var(--text-secondary);
+            opacity: 0.5;
+        }
+
+        /* Title Slide */
+        .title-slide {
+            text-align: center;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+
+        .title-slide h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+
+        .title-slide .subtitle {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin-top: 32px;
+        }
+
+        .tech-tag {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+
+        /* Content Slides */
+        .slide h2 {
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            font-weight: 700;
+            margin-bottom: 32px;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .slide h2::before {
+            content: '';
+            width: 4px;
+            height: 32px;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 24px;
+        }
+
+        .card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.06);
+        }
+
+        .card h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+
+        .card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .card-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--accent-light);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            font-size: 24px;
+        }
+
+        /* Stats */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+        }
+
+        .stat-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-top: 8px;
+        }
+
+        .stat-desc {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            margin-top: 4px;
+            opacity: 0.7;
+        }
+
+        /* Table */
+        .table-container {
+            overflow-x: auto;
+            margin-top: 24px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-secondary);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        th, td {
+            padding: 16px 20px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background: var(--bg-primary);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-secondary);
+        }
+
+        td {
+            font-size: 0.9rem;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover td {
+            background: var(--bg-primary);
+        }
+
+        /* Flow Chart */
+        .flow-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 32px;
+        }
+
+        .flow-step {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 24px;
+            text-align: center;
+            min-width: 140px;
+        }
+
+        .flow-step .step-num {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .flow-step .step-title {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .flow-arrow {
+            color: var(--text-secondary);
+            font-size: 24px;
+            opacity: 0.4;
+        }
+
+        /* Conclusion */
+        .conclusion-points {
+            display: grid;
+            gap: 20px;
+            margin-top: 24px;
+        }
+
+        .conclusion-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .conclusion-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--success);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .conclusion-text h4 {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .conclusion-text p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--text-primary);
+            color: white;
+        }
+
+        footer p {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .slide {
+                padding: 60px 6%;
+            }
+            .flow-arrow {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1: Title -->
+    <section class="slide title-slide">
+        <span class="slide-number">01</span>
+        <h1>PhishGuard</h1>
+        <p class="subtitle">Vision-Language Model tabanlı yerel AI destekli email phishing tespit sistemi</p>
+        <p style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 32px; font-weight: 500;">Toprak Necat Gök &nbsp;•&nbsp; Tunahan Büyükgebiz</p>
+        <div class="tech-stack">
+            <span class="tech-tag">Qwen3-VL-30B</span>
+            <span class="tech-tag">LM Studio</span>
+            <span class="tech-tag">Streamlit</span>
+            <span class="tech-tag">MoE Architecture</span>
+            <span class="tech-tag">24GB VRAM</span>
+        </div>
+    </section>
+
+    <!-- Slide 2: Problem -->
+    <section class="slide">
+        <span class="slide-number">02</span>
+        <h2>Problem ve Motivasyon</h2>
+        <div class="content-grid">
+            <div class="card">
+                <div class="card-icon">📧</div>
+                <h3>Phishing Yaygınlığı</h3>
+                <p>Siber saldırıların %90'ı email phishing ile başlıyor. Ortalama maliyet: $4.9M per breach.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎭</div>
+                <h3>Görsel Taklit</h3>
+                <p>Logo, tipografi ve layout manipülasyonu ile marka taklidi giderek sofistike hale geliyor.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔗</div>
+                <h3>Domain Spoofing</h3>
+                <p>Typosquatting ve homograph saldırıları geleneksel filtreleri atlatabiliyor.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🧠</div>
+                <h3>Sosyal Mühendislik</h3>
+                <p>Aciliyet, korku ve otorite manipülasyonu insan faktörünü hedef alıyor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Solution -->
+    <section class="slide">
+        <span class="slide-number">03</span>
+        <h2>Çözüm: Vision-Language Model</h2>
+        <div class="flow-container">
+            <div class="flow-step">
+                <div class="step-num">01</div>
+                <div class="step-title">Email Input</div>
+            </div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-step">
+                <div class="step-num">02</div>
+                <div class="step-title">Validation</div>
+            </div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-step">
+                <div class="step-num">03</div>
+                <div class="step-title">VLM Analysis</div>
+            </div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-step">
+                <div class="step-num">04</div>
+                <div class="step-title">JSON Parse</div>
+            </div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-step">
+                <div class="step-num">05</div>
+                <div class="step-title">Results</div>
+            </div>
+        </div>
+        <div class="content-grid" style="margin-top: 40px;">
+            <div class="card">
+                <h3>Qwen3-VL-30B-A3B</h3>
+                <p>30B parametre, ~3B aktif per token. MoE mimarisi ile 30B akıl yürütme, 3B hızında inference.</p>
+            </div>
+            <div class="card">
+                <h3>Dual-Mode Analysis</h3>
+                <p>Hem text hem image input desteği. OCR'sız görsel analiz ile layout ve tipografi anomali tespiti.</p>
+            </div>
+            <div class="card">
+                <h3>Local Inference</h3>
+                <p>LM Studio ile tamamen yerel çalışma. Veri gizliliği korunur, internet bağlantısı gerekmez.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: Model Details -->
+    <section class="slide">
+        <span class="slide-number">04</span>
+        <h2>MoE Mimarisi</h2>
+        <div class="content-grid">
+            <div class="card" style="grid-column: span 2;">
+                <h3>Mixture-of-Experts Avantajı</h3>
+                <p>128 expert network içinden her token için 8 expert seçilir. Bu sayede 30B parametreli modelin akıl yürütme kapasitesi, sadece 2.4-3B parametre aktif olarak kullanılarak elde edilir. Sonuç: Yüksek kalite + düşük gecikme.</p>
+            </div>
+        </div>
+        <div class="stats-grid" style="margin-top: 24px;">
+            <div class="stat-card">
+                <div class="stat-value">30B</div>
+                <div class="stat-label">Toplam Parametre</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">~3B</div>
+                <div class="stat-label">Aktif Parametre</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">128</div>
+                <div class="stat-label">Expert Count</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">24GB</div>
+                <div class="stat-label">VRAM Gereksinimi</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5: Analysis Output -->
+    <section class="slide">
+        <span class="slide-number">05</span>
+        <h2>Analiz Çıktıları</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Alan</th>
+                        <th>Açıklama</th>
+                        <th>Örnek</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>is_phishing</strong></td>
+                        <td>Phishing durumu</td>
+                        <td>true / false</td>
+                    </tr>
+                    <tr>
+                        <td><strong>confidence</strong></td>
+                        <td>Güven skoru</td>
+                        <td>0-100%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>risk_level</strong></td>
+                        <td>Risk seviyesi</td>
+                        <td>low / medium / high / critical</td>
+                    </tr>
+                    <tr>
+                        <td><strong>attack_type</strong></td>
+                        <td>Saldırı türü</td>
+                        <td>Credential Harvesting, BEC</td>
+                    </tr>
+                    <tr>
+                        <td><strong>indicators</strong></td>
+                        <td>Tespit edilen göstergeler</td>
+                        <td>Domain spoofing, urgency</td>
+                    </tr>
+                    <tr>
+                        <td><strong>recommendations</strong></td>
+                        <td>Güvenlik önerileri</td>
+                        <td>Link'e tıklamayın...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Slide 6: Test Dataset -->
+    <section class="slide">
+        <span class="slide-number">06</span>
+        <h2>Test Dataset</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value">100</div>
+                <div class="stat-label">Toplam Örnek</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">50</div>
+                <div class="stat-label">Text Sample</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">50</div>
+                <div class="stat-label">Image Sample</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">50/50</div>
+                <div class="stat-label">Phishing / Legitimate</div>
+            </div>
+        </div>
+        <div class="content-grid" style="margin-top: 32px;">
+            <div class="card">
+                <h3>Attack Types</h3>
+                <p>Credential Harvesting, Business Email Compromise, Delivery Scam, Tax Scam, Account Suspension, Invoice Fraud</p>
+            </div>
+            <div class="card">
+                <h3>Target Brands</h3>
+                <p>PayPal, Microsoft, Amazon, Netflix, DHL, Apple, Google, LinkedIn, Dropbox</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 7: Performance -->
+    <section class="slide">
+        <span class="slide-number">07</span>
+        <h2>Performans Hedefleri</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value">≥90%</div>
+                <div class="stat-label">Accuracy</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">≥88%</div>
+                <div class="stat-label">Precision</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">≥92%</div>
+                <div class="stat-label">Recall</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">3-5s</div>
+                <div class="stat-label">Response Time</div>
+            </div>
+        </div>
+        <div class="content-grid" style="margin-top: 32px;">
+            <div class="card" style="border-left: 3px solid var(--warning);">
+                <h3>Sistem Gereksinimleri</h3>
+                <p><strong>GPU:</strong> 24GB VRAM (RTX 3090/4090) &nbsp;|&nbsp; <strong>RAM:</strong> 32GB &nbsp;|&nbsp; <strong>Python:</strong> 3.9+</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 8: Conclusion -->
+    <section class="slide">
+        <span class="slide-number">08</span>
+        <h2>Sonuç ve Katkılar</h2>
+        <div class="conclusion-points">
+            <div class="conclusion-item">
+                <div class="conclusion-icon">✓</div>
+                <div class="conclusion-text">
+                    <h4>Unified Analysis</h4>
+                    <p>Vision-Language Model ile hem text hem image analizi tek modelde birleştirildi</p>
+                </div>
+            </div>
+            <div class="conclusion-item">
+                <div class="conclusion-icon">✓</div>
+                <div class="conclusion-text">
+                    <h4>Privacy-First</h4>
+                    <p>Tamamen yerel çalışma ile veri gizliliği korunuyor, cloud bağımlılığı yok</p>
+                </div>
+            </div>
+            <div class="conclusion-item">
+                <div class="conclusion-icon">✓</div>
+                <div class="conclusion-text">
+                    <h4>Explainable AI</h4>
+                    <p>Her tespit için detaylı açıklama, kanıt ve uygulanabilir güvenlik önerileri</p>
+                </div>
+            </div>
+            <div class="conclusion-item">
+                <div class="conclusion-icon">✓</div>
+                <div class="conclusion-text">
+                    <h4>MoE Efficiency</h4>
+                    <p>30B akıl yürütme kapasitesi, 3B hızında inference ile optimal performans</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>PhishGuard — AI-Powered Email Phishing Detection System | Siber Güvenlik'e Giriş | Aralık 2024</p>
+    </footer>
+
+</body>
+</html>

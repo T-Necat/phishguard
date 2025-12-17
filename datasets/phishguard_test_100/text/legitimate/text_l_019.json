@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_019",
+  "content": "From: City Health Clinic <appointments@cityhealth.org>\nSubject: Appointment Reminder: Dr. Smith on Dec 23, 2024\nDate: Fri, 20 Dec 2024 09:00:00 +0000\n\nDear John Doe,\n\nThis is a reminder for your upcoming appointment with Dr. Smith.\n\nDate: Monday, December 23, 2024\nTime: 10:30 AM\nLocation: City Health Clinic, 456 Health St, Medville\n\nIf you need to reschedule, please call us at 555-123-4567 at least 24 hours in advance.\n\nConfirm your appointment: https://www.cityhealth.org/appointments/confirm/98765\n\nWe look forward to seeing you.\n\nSincerely,\nCity Health Clinic",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "City Health Clinic"
+}

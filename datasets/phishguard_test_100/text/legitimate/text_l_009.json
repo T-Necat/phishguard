@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_009",
+  "content": "From: Spotify <no-reply@spotify.com>\nSubject: Thanks for subscribing to Spotify Premium\nDate: Wed, 18 Dec 2024 16:20:00 +0000\n\nWelcome to Premium!\n\nYou're all set. Now you can enjoy ad-free music, offline listening, and unlimited skips.\n\nYour plan: Premium Individual\nPrice: $9.99/month\nNext bill date: January 18, 2025\n\nTo manage your subscription, visit your account page: https://www.spotify.com/account/overview\n\nHappy listening,\nThe Spotify Team",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Spotify"
+}

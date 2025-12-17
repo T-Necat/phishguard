@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_020",
+  "content": "From: Adobe Creative Cloud <notify@adobe.com>\nSubject: New updates to Creative Cloud apps are available\nDate: Fri, 20 Dec 2024 10:00:00 +0000\n\nWhat's New in Your Creative Cloud Apps\n\nWe've released new features and performance improvements for Photoshop, Illustrator, and Premiere Pro.\n\n- Photoshop: Enhanced AI-powered selection tools\n- Illustrator: New 3D and materials features\n- Premiere Pro: Improved performance for 4K editing\n\nUpdate your apps now to get the latest features.\n\nUpdate now: https://creativecloud.adobe.com/apps\n\nHappy creating,\nThe Adobe Team",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Adobe"
+}

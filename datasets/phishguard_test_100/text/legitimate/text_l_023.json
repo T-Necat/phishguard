@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_023",
+  "content": "From: Reddit <noreply@reddit.com>\nSubject: u/CoolUser replied to your comment in r/AskReddit\nDate: Fri, 20 Dec 2024 13:00:00 +0000\n\nu/CoolUser replied to your comment in 'What's the best movie of all time?':\n\n\"I totally agree! That movie is a masterpiece.\"\n\nContext: https://www.reddit.com/r/AskReddit/comments/abc123/whats_the_best_movie/xyz789/?context=3\n\nReply: https://www.reddit.com/r/AskReddit/comments/abc123/whats_the_best_movie/xyz789/\n\n---\nThis is an automated message. You can manage your notifications in your account settings.",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Reddit"
+}

@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_010",
+  "content": "From: Zoom <no-reply@zoom.us>\nSubject: Invitation: Webinar on 'The Future of Remote Work'\nDate: Wed, 18 Dec 2024 17:00:00 +0000\n\nYou are invited to a Zoom webinar.\n\nWhen: Dec 20, 2024 02:00 PM Pacific Time (US and Canada)\nTopic: The Future of Remote Work\n\nRegister in advance for this webinar:\nhttps://zoom.us/webinar/register/WN_ABC123XYZ\n\nAfter registering, you will receive a confirmation email containing information about joining the webinar.\n\nHosted by Industry Experts Inc.\n\nWe look forward to seeing you there.",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Zoom"
+}

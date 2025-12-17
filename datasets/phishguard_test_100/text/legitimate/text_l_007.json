@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_007",
+  "content": "From: Trello <noreply@trello.com>\nSubject: John Smith added you to the board 'Q1 Marketing Campaign'\nDate: Wed, 18 Dec 2024 15:30:00 +0000\n\nHi there,\n\nJohn Smith invited you to the Trello board 'Q1 Marketing Campaign'.\n\nGo to board: https://trello.com/b/board-id/q1-marketing-campaign\n\nWhat is Trello? It's the visual way to organize anything with anyone. Fun, flexible, and free.\n\nHappy planning,\nThe Trello Team",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Trello"
+}

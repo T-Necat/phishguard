@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_011",
+  "content": "From: Tech Corp Careers <careers@techcorp.com>\nSubject: We've received your application for Software Engineer\nDate: Thu, 19 Dec 2024 09:00:00 +0000\n\nDear John Doe,\n\nThank you for your interest in the Software Engineer position at Tech Corp. We have received your application.\n\nOur recruiting team will review your qualifications and experience. If your profile matches our requirements, we will contact you within the next two weeks to schedule an interview.\n\nYou can check the status of your application here: https://careers.techcorp.com/application-status/12345\n\nWe appreciate you taking the time to apply.\n\nSincerely,\nTech Corp Talent Acquisition",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Tech Corp"
+}

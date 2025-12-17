@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_002",
+  "content": "From: The Online Store <orders@the-online-store.com>\nSubject: Your Order #987654 is Confirmed!\nDate: Wed, 18 Dec 2024 09:30:00 +0000\n\nDear Customer,\n\nThank you for your recent purchase! We've received your order and are getting it ready for shipment.\n\nOrder Details:\nOrder Number: 987654\nOrder Date: December 18, 2024\n\nItems:\n- 1x Wireless Mouse - $29.99\n- 1x USB-C Cable - $12.99\n\nSubtotal: $42.98\nShipping: $5.00\nTotal: $47.98\n\nShipping Address:\nJohn Doe\n123 Example Street\nAnytown, USA 12345\n\nWe'll notify you again once your order has shipped. You can view your order details here: https://the-online-store.com/orders/987654\n\nThanks again for shopping with us!\n\nThe Online Store Team",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "The Online Store"
+}

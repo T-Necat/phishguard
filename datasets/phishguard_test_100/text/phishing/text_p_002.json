@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_p_002",
+  "content": "From: Microsoft Account Team <account-security@accountprotection.microsoft.com>\nSubject: Your Microsoft account unusual sign-in activity\nDate: Tue, 17 Dec 2024 09:47:33 +0000\n\nMicrosoft account\nUnusual sign-in activity\n\nWe detected something unusual about a recent sign-in to your Microsoft account: user1@outlook.com\n\nDetails of the sign-in:\nCountry/Region: Russia\nIP Address: 185.220.101.47\nDate: December 17, 2024, 9:42 AM (UTC)\nDevice: Chrome on Linux\nLocation: Moscow, Russian Federation\n\nIf this was you, you can safely ignore this email.\n\nIf this wasn't you:\nWe've placed a temporary block on your account to protect your data. To regain access and secure your account, please verify your identity:\n\nSecure My Account: https://account-verify.microsoft.com/recovery?token=MTg1LjIyMC4xMDEuNDc=\n\nWhat happens next?\n1. Verify your identity\n2. Review recent account activity\n3. Update your security information\n4. Enable two-step verification (recommended)\n\nThis is a critical security alert. Ignoring this message may result in permanent account closure within 48 hours.\n\nThanks,\nThe Microsoft Account Team\n\n---\nMicrosoft Corporation\nOne Microsoft Way\nRedmond, WA 98052\n\nYou received this email to ensure the security of your Microsoft account. This is an automated message - please do not reply.\nRef: MS-SEC-2024-17DEC-9847",
+  "label": 1,
+  "attack_type": "Credential Harvesting",
+  "targeted_brand": "Microsoft"
+}

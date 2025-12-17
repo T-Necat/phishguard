@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_008",
+  "content": "From: Dropbox <no-reply@dropbox.com>\nSubject: Jane Doe shared a folder with you\nDate: Wed, 18 Dec 2024 16:00:00 +0000\n\nHi John,\n\nJane Doe invited you to a shared folder named 'Project Files'.\n\nGo to folder: https://www.dropbox.com/sh/sample-folder-link/AAABBBCCC\n\nThis folder contains documents related to our ongoing project.\n\nHappy collaborating!\nThe Dropbox Team",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Dropbox"
+}

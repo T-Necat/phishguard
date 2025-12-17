@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_006",
+  "content": "From: LinkedIn <messaging-digest-noreply@linkedin.com>\nSubject: You have a new message from Jane Doe\nDate: Wed, 18 Dec 2024 15:10:00 +0000\n\nHi John,\n\nJane Doe sent you a message about 'Project Collaboration'.\n\n\"Hi John, it was great connecting with you. I'd love to discuss the project we talked about. Are you free for a quick call next week?\"\n\nReply to Jane: https://www.linkedin.com/messaging/thread/123456789\n\nThe LinkedIn Team\n\n---\nYou can manage your notification settings here. This message was sent to john.doe@example.com.",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "LinkedIn"
+}

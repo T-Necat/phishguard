@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_004",
+  "content": "From: Google <no-reply@accounts.google.com>\nSubject: Security alert: New sign-in to your Google Account\nDate: Wed, 18 Dec 2024 12:15:30 +0000\n\nYour Google Account was just signed into from a new Windows device. You're getting this email to make sure it was you.\n\nActivity Details:\nTime: December 18, 2024, 12:15 PM UTC\nDevice: Windows PC\nLocation: Near London, UK (IP address: 203.0.113.1)\n\nIf this was you, you don't need to do anything.\n\nIf you don't recognize this activity, please secure your account immediately by changing your password.\n\nCheck activity: https://myaccount.google.com/notifications\n\nThank you,\nThe Google Accounts Team\n\n---\nThis email can't receive replies. For more information, visit the Google Account Help Center.",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Google"
+}

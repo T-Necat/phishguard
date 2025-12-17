@@ -1,0 +1,7 @@
+{
+  "sample_id": "text_l_014",
+  "content": "From: Chase Bank <no-reply@chase.com>\nSubject: A payment of $75.50 was sent from your account\nDate: Thu, 19 Dec 2024 12:00:00 +0000\n\nTransaction Alert\n\nA payment of $75.50 was sent to 'City Electricity' from your checking account ending in 1234 on December 19, 2024.\n\nIf you authorized this payment, no action is needed.\n\nIf you do not recognize this transaction, please contact us immediately at 1-800-935-9935 or visit https://www.chase.com/security to report it.\n\nThank you,\nChase Online Banking",
+  "label": 0,
+  "attack_type": null,
+  "targeted_brand": "Chase Bank"
+}
